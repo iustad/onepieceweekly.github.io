@@ -12,7 +12,7 @@
 <meta property="og:title" content="One Piece Chapter 1203 Release Date, Countdown &amp; Spoilers Schedule">
 <meta property="og:description" content="Next One Piece chapter 1203 expected 3 January 2027. Countdown, Japan/USA times and spoilers schedule.">
 <meta property="og:url" content="https://onepieceweekly.github.io/">
-<meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://onepieceweekly.github.io/assets/hero-pirate.webp"><meta name="twitter:image" content="https://onepieceweekly.github.io/assets/hero-pirate.webp">
+<meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://onepieceweekly.github.io/assets/hero-animated-crew.webp"><meta name="twitter:image" content="https://onepieceweekly.github.io/assets/hero-animated-crew.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"One Piece Weekly","url":"https://onepieceweekly.github.io/","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When does One Piece chapter 1203 come out?","acceptedAnswer":{"@type":"Answer","text":"One Piece chapter 1203 is expected around 3 January 2027 in the USA and 4 January 2027 in Japan, after the Weekly Shonen Jump New Year break. The date is expected, not officially confirmed."}},{"@type":"Question","name":"Why is there no One Piece chapter this week?","acceptedAnswer":{"@type":"Answer","text":"Weekly Shonen Jump takes a planned break around New Year, and Eiichiro Oda also takes regular rest weeks. There is no chapter on 27 December 2026."}},{"@type":"Question","name":"What is the latest One Piece chapter?","acceptedAnswer":{"@type":"Answer","text":"The latest chapter is 1202, released on 20 December 2026 in English on VIZ and MANGA Plus."}},{"@type":"Question","name":"How many One Piece episodes and seasons are there?","acceptedAnswer":{"@type":"Answer","text":"The anime has 22 seasons and 1,180 episodes. Episode 1180 aired on 27 September 2026 and the anime returns in 2027."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,9 +23,16 @@ header{background:#ffffff;border-bottom:1px solid #d9ecec;box-shadow:0 2px 12px 
 .brand{font-size:23px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;color:#0f3d44;text-decoration:none}.brand span{color:#0e9a9a}
 nav a{color:#33565d;font-weight:600;margin-right:16px;text-decoration:none}nav a:hover{color:#0e7c86;text-decoration:underline}
 .badge{background:#e0f5f3;color:#0b6b72;padding:6px 12px;font-weight:700;border-radius:999px;font-size:13px;white-space:nowrap}
-.hero{position:relative;min-height:70vh;min-height:70svh;display:flex;align-items:center;background:url('/assets/hero-pirate.webp') center/cover}
-.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,17,34,.90) 0%,rgba(4,17,34,.78) 46%,rgba(4,17,34,.38) 100%),linear-gradient(180deg,rgba(4,17,34,.45),transparent 42%,rgba(4,17,34,.72))}
-.hero-in{position:relative;z-index:1;max-width:1100px;margin:auto;padding:80px 20px;width:100%;color:#fff}
+.hero{position:relative;min-height:70vh;min-height:70svh;display:flex;align-items:center;overflow:hidden;background:#0b3550}
+.hero-bg{position:absolute;inset:-4% -3%;width:106%;height:108%;object-fit:cover;object-position:center right;animation:heroCrewDrift 16s ease-in-out infinite alternate;will-change:transform}
+.hero:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(4,17,34,.92) 0%,rgba(4,17,34,.80) 42%,rgba(4,17,34,.25) 72%,rgba(4,17,34,.12) 100%),linear-gradient(180deg,rgba(4,17,34,.38),transparent 42%,rgba(4,17,34,.62))}
+.hero:after{content:'';position:absolute;left:-20%;right:-20%;bottom:-70px;height:150px;z-index:1;background:radial-gradient(ellipse at 20% 0%,rgba(125,211,216,.38),transparent 55%),radial-gradient(ellipse at 70% 0%,rgba(255,255,255,.30),transparent 52%);animation:heroWaves 7s ease-in-out infinite alternate;pointer-events:none}
+.hero-sparkles{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 2px,transparent 3px),radial-gradient(circle,rgba(125,211,216,.9) 0 2px,transparent 3px),radial-gradient(circle,rgba(255,255,255,.75) 0 1px,transparent 2px);background-size:190px 170px,260px 230px,140px 150px;background-position:20px 40px,120px 90px,70px 20px;animation:heroSparkles 9s linear infinite;opacity:.75}
+@keyframes heroCrewDrift{from{transform:scale(1.04) translate3d(0,0,0)}to{transform:scale(1.13) translate3d(-1.6%,-1.8%,0)}}
+@keyframes heroSparkles{from{background-position:20px 40px,120px 90px,70px 20px}to{background-position:20px -130px,120px -140px,70px -130px}}
+@keyframes heroWaves{from{transform:translateX(-2%) translateY(8px)}to{transform:translateX(2%) translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.hero-bg,.hero-sparkles,.hero:after{animation:none}}
+.hero-in{position:relative;z-index:2;max-width:1100px;margin:auto;padding:80px 20px;width:100%;color:#fff}
 .kicker{display:inline-block;background:#0e9a9a;color:#fff;padding:6px 12px;font-weight:700;border-radius:6px;font-size:13px;letter-spacing:1px;box-shadow:0 2px 10px rgba(0,0,0,.35)}
 h1{font-family:'Poppins',Arial,sans-serif;font-weight:800;letter-spacing:-.5px}
 .hero h1{font-size:clamp(42px,7vw,84px);line-height:1.08;text-transform:uppercase;margin:16px 0;color:#fff;text-shadow:0 3px 6px rgba(0,0,0,.75),0 8px 28px rgba(0,0,0,.65)}
@@ -76,7 +83,7 @@ footer a:hover{color:#0e7c86;text-decoration:underline}
 </head>
 <body>
 <header><a href="/" class="brand" aria-label="One Piece Weekly - Home">One Piece <span>Weekly</span></a><nav><a href="/">HOME</a><a href="/chapters.html">CHAPTERS</a><a href="/episodes.html">EPISODES</a><span class="badge">CHAPTER 1203 • 3 JAN 2027</span></nav></header>
-<section class="hero"><div class="hero-in">
+<section class="hero"><img class="hero-bg" src="/assets/hero-animated-crew.webp" alt="Animated original anime pirate crew sailing toward a giant tree island" fetchpriority="high"><div class="hero-sparkles" aria-hidden="true"></div><div class="hero-in">
 <span class="kicker">NEXT CHAPTER • WEEKLY SHONEN JUMP</span>
 <h1>One Piece<br>Chapter <em>1203</em><br>Release Date</h1>
 <p class="big"><strong>Sunday 3 January 2027 USA • Monday 4 January Japan.</strong> No chapter 27 December — New Year break.</p>
